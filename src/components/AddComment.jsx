@@ -23,7 +23,7 @@ class AddComment extends Component {
             body: JSON.stringify(this.state.review),
             headers: {
               'Content-Type': 'application/json',
-              //   Authorization: 'Bearer ' + key,
+              Authorization: 'Bearer ' + key,
             },
           })
             .then((res) => {
